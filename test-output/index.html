@@ -1,0 +1,1385 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 5 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Default_suite" class="navigator-link">
+              <span class="suite-name border-failed">Default suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Default_suite" class="navigator-link ">
+                    <span>C:\Users\cs7\AppData\Local\Temp\testng-eclipse-1219576677\testng-customsuite.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Default_suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Default_suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Default_suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Default_suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Default_suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Default_suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">34 methods, 5 failed,   29 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Default_suite" class="hide-methods failed suite-Default_suite"> (hide)</a> <!-- hide-methods failed suite-Default_suite -->
+                      <a href="#" panel-name="suite-Default_suite" class="show-methods failed suite-Default_suite"> (show)</a> <!-- show-methods failed suite-Default_suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Default_suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="testInsufficientBalance">testInsufficientBalance</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="testLoginScenarios(4. Empty Fields, , , Please enter, true)">testLoginScenarios(4. Empty Fields, , , Please enter, true)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="testLoginScenarios(3. Unregistered User, non_existent_123, demo, User does not exist, true)">testLoginScenarios(3. Unregistered User, non_existent_123, demo, User does not exist, true)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="testLoginScenarios(2. Incorrect Password, john, wrong_pass, Invalid credentials, true)">testLoginScenarios(2. Incorrect Password, john, wrong_pass, Invalid credentials, true)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="testMissingLoanInfo">testMissingLoanInfo</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Default_suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Default_suite" class="hide-methods passed suite-Default_suite"> (hide)</a> <!-- hide-methods passed suite-Default_suite -->
+                      <a href="#" panel-name="suite-Default_suite" class="show-methods passed suite-Default_suite"> (show)</a> <!-- show-methods passed suite-Default_suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Default_suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="filterByDateRange">filterByDateRange</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="openSupportForm">openSupportForm</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="sortTransactions">sortTransactions</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="testButtonsClickability">testButtonsClickability</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="testEmptySupportFields">testEmptySupportFields</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="testEmptyTransferFields">testEmptyTransferFields</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="testLoanScenarios(24. Exceed Eligibility, 9999999, 1)">testLoanScenarios(24. Exceed Eligibility, 9999999, 1)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="testLoanScenarios(22. Loan Request Valid, 1000, 100)">testLoanScenarios(22. Loan Request Valid, 1000, 100)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="testLoginScenarios(5. Invalid Format, user@com, demo, , false)">testLoginScenarios(5. Invalid Format, user@com, demo, , false)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="testLoginScenarios(1. Valid Credentials, john, demo, Accounts Overview, true)">testLoginScenarios(1. Valid Credentials, john, demo, Accounts Overview, true)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="testLogoRedirect">testLogoRedirect</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="testNavigationFlow">testNavigationFlow</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="testPasswordMasking">testPasswordMasking</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="testPopupsAndAlerts">testPopupsAndAlerts</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="testRememberMe">testRememberMe</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="testSameAccountTransfer">testSameAccountTransfer</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="testSessionTimeout">testSessionTimeout</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="testSupportForm(27. Submit Valid Support, Test User, test@test.com, 12345, Query, thank you)">testSupportForm(27. Submit Valid Support, Test User, test@test.com, 12345, Query, thank you)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="testSupportForm(29. Support Acknowledge, Agent X, agent@test.com, 9999, Automated msg, thank you)">testSupportForm(29. Support Acknowledge, Agent X, agent@test.com, 9999, Automated msg, thank you)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="testTransferScenarios(16. Valid Internal Transfer, 50, Transfer Complete!)">testTransferScenarios(16. Valid Internal Transfer, 50, Transfer Complete!)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="testTransferScenarios(20. Decimal Amount Transfer, 10.50, Transfer Complete!)">testTransferScenarios(20. Decimal Amount Transfer, 10.50, Transfer Complete!)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="testUIAlignment">testUIAlignment</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="validateTransactionDetails">validateTransactionDetails</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="validateTransferConfirmation">validateTransferConfirmation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="validateUpdatedBalance">validateUpdatedBalance</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="verifyLoanStatusResult">verifyLoanStatusResult</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="viewCheckingAccountSummary">viewCheckingAccountSummary</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="viewFullHistory">viewFullHistory</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="tests.ParaBankTests" class="method navigator-link" hash-for-method="viewSavingsAccountSummary">viewSavingsAccountSummary</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Default_suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Default_suite" class="panel Default_suite">
+          <div class="suite-Default_suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">tests.ParaBankTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testInsufficientBalance">
+                  </a> <!-- testInsufficientBalance -->
+                  <span class="method-name">testInsufficientBalance</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at org.testng.Assert.assertTrue(Assert.java:67)
+	at tests.ParaBankTests.testInsufficientBalance(ParaBankTests.java:150)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:848)
+	at org.testng.TestRunner.run(TestRunner.java:621)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testLoginScenarios(4. Empty Fields, , , Please enter, true)">
+                  </a> <!-- testLoginScenarios(4. Empty Fields, , , Please enter, true) -->
+                  <span class="method-name">testLoginScenarios</span>
+                  <span class="parameters">(4. Empty Fields,,,Please enter,true)</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at org.testng.Assert.assertTrue(Assert.java:67)
+	at tests.ParaBankTests.testLoginScenarios(ParaBankTests.java:33)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:848)
+	at org.testng.TestRunner.run(TestRunner.java:621)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testLoginScenarios(3. Unregistered User, non_existent_123, demo, User does not exist, true)">
+                  </a> <!-- testLoginScenarios(3. Unregistered User, non_existent_123, demo, User does not exist, true) -->
+                  <span class="method-name">testLoginScenarios</span>
+                  <span class="parameters">(3. Unregistered User,non_existent_123,demo,User does not exist,true)</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at org.testng.Assert.assertTrue(Assert.java:67)
+	at tests.ParaBankTests.testLoginScenarios(ParaBankTests.java:33)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:848)
+	at org.testng.TestRunner.run(TestRunner.java:621)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testLoginScenarios(2. Incorrect Password, john, wrong_pass, Invalid credentials, true)">
+                  </a> <!-- testLoginScenarios(2. Incorrect Password, john, wrong_pass, Invalid credentials, true) -->
+                  <span class="method-name">testLoginScenarios</span>
+                  <span class="parameters">(2. Incorrect Password,john,wrong_pass,Invalid credentials,true)</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at org.testng.Assert.assertTrue(Assert.java:67)
+	at tests.ParaBankTests.testLoginScenarios(ParaBankTests.java:33)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:848)
+	at org.testng.TestRunner.run(TestRunner.java:621)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testMissingLoanInfo">
+                  </a> <!-- testMissingLoanInfo -->
+                  <span class="method-name">testMissingLoanInfo</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //div[@id=&apos;rightPanel&apos;]//p[contains(@class, &apos;error&apos;)] | //span[contains(@id, &apos;.errors&apos;)] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.16.1&apos;, revision: &apos;9b4c83354e&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.110, chrome: {chromedriverVersion: 144.0.7559.109 (6a8d5e49388..., userDataDir: C:\Users\cs7\AppData\Local\...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61530}, goog:processID: 63008, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61530/devtoo..., se:cdpVersion: 144.0.7559.110, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 81b9fef611c2fe46240c4e664fd3de93
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:229)
+	at tests.ParaBankTests.testMissingLoanInfo(ParaBankTests.java:205)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:848)
+	at org.testng.TestRunner.run(TestRunner.java:621)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Default_suite-class-failed -->
+          <div class="suite-Default_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.ParaBankTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="filterByDateRange">
+                  </a> <!-- filterByDateRange -->
+                  <span class="method-name">filterByDateRange</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="openSupportForm">
+                  </a> <!-- openSupportForm -->
+                  <span class="method-name">openSupportForm</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="sortTransactions">
+                  </a> <!-- sortTransactions -->
+                  <span class="method-name">sortTransactions</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testButtonsClickability">
+                  </a> <!-- testButtonsClickability -->
+                  <span class="method-name">testButtonsClickability</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testEmptySupportFields">
+                  </a> <!-- testEmptySupportFields -->
+                  <span class="method-name">testEmptySupportFields</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testEmptyTransferFields">
+                  </a> <!-- testEmptyTransferFields -->
+                  <span class="method-name">testEmptyTransferFields</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testLoanScenarios(24. Exceed Eligibility, 9999999, 1)">
+                  </a> <!-- testLoanScenarios(24. Exceed Eligibility, 9999999, 1) -->
+                  <span class="method-name">testLoanScenarios</span>
+                  <span class="parameters">(24. Exceed Eligibility,9999999,1)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testLoanScenarios(22. Loan Request Valid, 1000, 100)">
+                  </a> <!-- testLoanScenarios(22. Loan Request Valid, 1000, 100) -->
+                  <span class="method-name">testLoanScenarios</span>
+                  <span class="parameters">(22. Loan Request Valid,1000,100)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testLoginScenarios(5. Invalid Format, user@com, demo, , false)">
+                  </a> <!-- testLoginScenarios(5. Invalid Format, user@com, demo, , false) -->
+                  <span class="method-name">testLoginScenarios</span>
+                  <span class="parameters">(5. Invalid Format,user@com,demo,,false)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testLoginScenarios(1. Valid Credentials, john, demo, Accounts Overview, true)">
+                  </a> <!-- testLoginScenarios(1. Valid Credentials, john, demo, Accounts Overview, true) -->
+                  <span class="method-name">testLoginScenarios</span>
+                  <span class="parameters">(1. Valid Credentials,john,demo,Accounts Overview,true)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testLogoRedirect">
+                  </a> <!-- testLogoRedirect -->
+                  <span class="method-name">testLogoRedirect</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testNavigationFlow">
+                  </a> <!-- testNavigationFlow -->
+                  <span class="method-name">testNavigationFlow</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testPasswordMasking">
+                  </a> <!-- testPasswordMasking -->
+                  <span class="method-name">testPasswordMasking</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testPopupsAndAlerts">
+                  </a> <!-- testPopupsAndAlerts -->
+                  <span class="method-name">testPopupsAndAlerts</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testRememberMe">
+                  </a> <!-- testRememberMe -->
+                  <span class="method-name">testRememberMe</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSameAccountTransfer">
+                  </a> <!-- testSameAccountTransfer -->
+                  <span class="method-name">testSameAccountTransfer</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSessionTimeout">
+                  </a> <!-- testSessionTimeout -->
+                  <span class="method-name">testSessionTimeout</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSupportForm(27. Submit Valid Support, Test User, test@test.com, 12345, Query, thank you)">
+                  </a> <!-- testSupportForm(27. Submit Valid Support, Test User, test@test.com, 12345, Query, thank you) -->
+                  <span class="method-name">testSupportForm</span>
+                  <span class="parameters">(27. Submit Valid Support,Test User,test@test.com,12345,Query,thank you)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSupportForm(29. Support Acknowledge, Agent X, agent@test.com, 9999, Automated msg, thank you)">
+                  </a> <!-- testSupportForm(29. Support Acknowledge, Agent X, agent@test.com, 9999, Automated msg, thank you) -->
+                  <span class="method-name">testSupportForm</span>
+                  <span class="parameters">(29. Support Acknowledge,Agent X,agent@test.com,9999,Automated msg,thank you)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testTransferScenarios(16. Valid Internal Transfer, 50, Transfer Complete!)">
+                  </a> <!-- testTransferScenarios(16. Valid Internal Transfer, 50, Transfer Complete!) -->
+                  <span class="method-name">testTransferScenarios</span>
+                  <span class="parameters">(16. Valid Internal Transfer,50,Transfer Complete!)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testTransferScenarios(20. Decimal Amount Transfer, 10.50, Transfer Complete!)">
+                  </a> <!-- testTransferScenarios(20. Decimal Amount Transfer, 10.50, Transfer Complete!) -->
+                  <span class="method-name">testTransferScenarios</span>
+                  <span class="parameters">(20. Decimal Amount Transfer,10.50,Transfer Complete!)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testUIAlignment">
+                  </a> <!-- testUIAlignment -->
+                  <span class="method-name">testUIAlignment</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="validateTransactionDetails">
+                  </a> <!-- validateTransactionDetails -->
+                  <span class="method-name">validateTransactionDetails</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="validateTransferConfirmation">
+                  </a> <!-- validateTransferConfirmation -->
+                  <span class="method-name">validateTransferConfirmation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="validateUpdatedBalance">
+                  </a> <!-- validateUpdatedBalance -->
+                  <span class="method-name">validateUpdatedBalance</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyLoanStatusResult">
+                  </a> <!-- verifyLoanStatusResult -->
+                  <span class="method-name">verifyLoanStatusResult</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="viewCheckingAccountSummary">
+                  </a> <!-- viewCheckingAccountSummary -->
+                  <span class="method-name">viewCheckingAccountSummary</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="viewFullHistory">
+                  </a> <!-- viewFullHistory -->
+                  <span class="method-name">viewFullHistory</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="viewSavingsAccountSummary">
+                  </a> <!-- viewSavingsAccountSummary -->
+                  <span class="method-name">viewSavingsAccountSummary</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Default_suite-class-passed -->
+        </div> <!-- panel Default_suite -->
+        <div panel-name="test-xml-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\cs7\AppData\Local\Temp\testng-eclipse-1219576677\testng-customsuite.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Default suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Default test&quot; verbose=&quot;2&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;tests.ParaBankTests&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Default test --&gt;
+&lt;/suite&gt; &lt;!-- Default suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Default suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Default test (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Default suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Default suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Default_suite');
+function tableData_Default_suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(34);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'testMissingLoanInfo')
+data.setCell(0, 2, 'tests.ParaBankTests')
+data.setCell(0, 3, 17459);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'testSupportForm')
+data.setCell(1, 2, 'tests.ParaBankTests')
+data.setCell(1, 3, 6255);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'testSupportForm')
+data.setCell(2, 2, 'tests.ParaBankTests')
+data.setCell(2, 3, 5211);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'testTransferScenarios')
+data.setCell(3, 2, 'tests.ParaBankTests')
+data.setCell(3, 3, 4119);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'validateTransferConfirmation')
+data.setCell(4, 2, 'tests.ParaBankTests')
+data.setCell(4, 3, 3506);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'viewSavingsAccountSummary')
+data.setCell(5, 2, 'tests.ParaBankTests')
+data.setCell(5, 3, 3229);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'verifyLoanStatusResult')
+data.setCell(6, 2, 'tests.ParaBankTests')
+data.setCell(6, 3, 3121);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'testLoanScenarios')
+data.setCell(7, 2, 'tests.ParaBankTests')
+data.setCell(7, 3, 3080);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'testLoginScenarios')
+data.setCell(8, 2, 'tests.ParaBankTests')
+data.setCell(8, 3, 2957);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'testTransferScenarios')
+data.setCell(9, 2, 'tests.ParaBankTests')
+data.setCell(9, 3, 2782);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'testLoanScenarios')
+data.setCell(10, 2, 'tests.ParaBankTests')
+data.setCell(10, 3, 2718);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'sortTransactions')
+data.setCell(11, 2, 'tests.ParaBankTests')
+data.setCell(11, 3, 2691);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'testEmptyTransferFields')
+data.setCell(12, 2, 'tests.ParaBankTests')
+data.setCell(12, 3, 2578);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'testInsufficientBalance')
+data.setCell(13, 2, 'tests.ParaBankTests')
+data.setCell(13, 3, 2440);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'viewCheckingAccountSummary')
+data.setCell(14, 2, 'tests.ParaBankTests')
+data.setCell(14, 3, 2225);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'filterByDateRange')
+data.setCell(15, 2, 'tests.ParaBankTests')
+data.setCell(15, 3, 2048);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'testLoginScenarios')
+data.setCell(16, 2, 'tests.ParaBankTests')
+data.setCell(16, 3, 2032);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'validateTransactionDetails')
+data.setCell(17, 2, 'tests.ParaBankTests')
+data.setCell(17, 3, 1943);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'testSameAccountTransfer')
+data.setCell(18, 2, 'tests.ParaBankTests')
+data.setCell(18, 3, 1844);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'testSessionTimeout')
+data.setCell(19, 2, 'tests.ParaBankTests')
+data.setCell(19, 3, 1825);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'testNavigationFlow')
+data.setCell(20, 2, 'tests.ParaBankTests')
+data.setCell(20, 3, 1680);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'viewFullHistory')
+data.setCell(21, 2, 'tests.ParaBankTests')
+data.setCell(21, 3, 1488);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'testEmptySupportFields')
+data.setCell(22, 2, 'tests.ParaBankTests')
+data.setCell(22, 3, 1414);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'testLoginScenarios')
+data.setCell(23, 2, 'tests.ParaBankTests')
+data.setCell(23, 3, 1285);
+data.setCell(24, 0, 24)
+data.setCell(24, 1, 'testLoginScenarios')
+data.setCell(24, 2, 'tests.ParaBankTests')
+data.setCell(24, 3, 1153);
+data.setCell(25, 0, 25)
+data.setCell(25, 1, 'validateUpdatedBalance')
+data.setCell(25, 2, 'tests.ParaBankTests')
+data.setCell(25, 3, 1122);
+data.setCell(26, 0, 26)
+data.setCell(26, 1, 'testLogoRedirect')
+data.setCell(26, 2, 'tests.ParaBankTests')
+data.setCell(26, 3, 992);
+data.setCell(27, 0, 27)
+data.setCell(27, 1, 'testLoginScenarios')
+data.setCell(27, 2, 'tests.ParaBankTests')
+data.setCell(27, 3, 938);
+data.setCell(28, 0, 28)
+data.setCell(28, 1, 'openSupportForm')
+data.setCell(28, 2, 'tests.ParaBankTests')
+data.setCell(28, 3, 647);
+data.setCell(29, 0, 29)
+data.setCell(29, 1, 'testPasswordMasking')
+data.setCell(29, 2, 'tests.ParaBankTests')
+data.setCell(29, 3, 318);
+data.setCell(30, 0, 30)
+data.setCell(30, 1, 'testRememberMe')
+data.setCell(30, 2, 'tests.ParaBankTests')
+data.setCell(30, 3, 119);
+data.setCell(31, 0, 31)
+data.setCell(31, 1, 'testButtonsClickability')
+data.setCell(31, 2, 'tests.ParaBankTests')
+data.setCell(31, 3, 83);
+data.setCell(32, 0, 32)
+data.setCell(32, 1, 'testPopupsAndAlerts')
+data.setCell(32, 2, 'tests.ParaBankTests')
+data.setCell(32, 3, 64);
+data.setCell(33, 0, 33)
+data.setCell(33, 1, 'testUIAlignment')
+data.setCell(33, 2, 'tests.ParaBankTests')
+data.setCell(33, 3, 55);
+window.suiteTableData['Default_suite']= { tableData: data, tableDiv: 'times-div-Default_suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 1 minutes</span>
+              <div id="times-div-Default_suite">
+              </div> <!-- times-div-Default_suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Default suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.ParaBankTests</div> <!-- chronological-class-name -->
+              <div class="configuration-suite before">
+                <span class="method-name">setupSuite</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-suite before -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">630 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testLoginScenarios(1. Valid Credentials, john, demo, Accounts Overview, true)</span>
+                <span class="method-start">8662 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testLoginScenarios status=SUCCESS method=ParaBankTests.testLoginScenarios(java.lang...)</span>
+                <span class="method-start">9972 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">13977 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testLoginScenarios(2. Incorrect Password, john, wrong_pass, Invalid credentials, true)</span>
+                <span class="method-start">19949 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testLoginScenarios status=FAILURE method=ParaBankTests.testLoginScenarios(java.lang...)</span>
+                <span class="method-start">22011 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">25017 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testLoginScenarios(3. Unregistered User, non_existent_123, demo, User does not exist, true)</span>
+                <span class="method-start">31587 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testLoginScenarios status=FAILURE method=ParaBankTests.testLoginScenarios(java.lang...)</span>
+                <span class="method-start">34549 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">36882 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testLoginScenarios(4. Empty Fields, , , Please enter, true)</span>
+                <span class="method-start">45241 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testLoginScenarios status=FAILURE method=ParaBankTests.testLoginScenarios(java.lang...)</span>
+                <span class="method-start">46423 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">51820 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testLoginScenarios(5. Invalid Format, user@com, demo, , false)</span>
+                <span class="method-start">59835 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testLoginScenarios status=SUCCESS method=ParaBankTests.testLoginScenarios(java.lang...)</span>
+                <span class="method-start">60786 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">64773 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testPasswordMasking</span>
+                <span class="method-start">70045 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testPasswordMasking status=SUCCESS method=ParaBankTests.testPasswordMasking()[pri:6...)</span>
+                <span class="method-start">70364 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">71450 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testSessionTimeout</span>
+                <span class="method-start">76494 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testSessionTimeout status=SUCCESS method=ParaBankTests.testSessionTimeout()[pri:7, ...)</span>
+                <span class="method-start">78330 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">79749 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testRememberMe</span>
+                <span class="method-start">85359 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testRememberMe status=SUCCESS method=ParaBankTests.testRememberMe()[pri:8, instance...)</span>
+                <span class="method-start">85491 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">88773 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">viewCheckingAccountSummary</span>
+                <span class="method-start">93482 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=viewCheckingAccountSummary status=SUCCESS method=ParaBankTests.viewCheckingAccountS...)</span>
+                <span class="method-start">95708 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">96681 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">viewSavingsAccountSummary</span>
+                <span class="method-start">100730 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=viewSavingsAccountSummary status=SUCCESS method=ParaBankTests.viewSavingsAccountSum...)</span>
+                <span class="method-start">103960 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">105056 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">validateUpdatedBalance</span>
+                <span class="method-start">110188 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=validateUpdatedBalance status=SUCCESS method=ParaBankTests.validateUpdatedBalance()...)</span>
+                <span class="method-start">111314 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">113490 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">viewFullHistory</span>
+                <span class="method-start">118771 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=viewFullHistory status=SUCCESS method=ParaBankTests.viewFullHistory()[pri:12, insta...)</span>
+                <span class="method-start">120264 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">122223 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">validateTransactionDetails</span>
+                <span class="method-start">128350 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=validateTransactionDetails status=SUCCESS method=ParaBankTests.validateTransactionD...)</span>
+                <span class="method-start">130294 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">131133 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">filterByDateRange</span>
+                <span class="method-start">136305 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=filterByDateRange status=SUCCESS method=ParaBankTests.filterByDateRange()[pri:14, i...)</span>
+                <span class="method-start">138356 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">140148 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">sortTransactions</span>
+                <span class="method-start">145708 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=sortTransactions status=SUCCESS method=ParaBankTests.sortTransactions()[pri:15, ins...)</span>
+                <span class="method-start">148400 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">149557 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testTransferScenarios(16. Valid Internal Transfer, 50, Transfer Complete!)</span>
+                <span class="method-start">154931 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testTransferScenarios status=SUCCESS method=ParaBankTests.testTransferScenarios(jav...)</span>
+                <span class="method-start">157718 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">158947 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testTransferScenarios(20. Decimal Amount Transfer, 10.50, Transfer Complete!)</span>
+                <span class="method-start">164378 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testTransferScenarios status=SUCCESS method=ParaBankTests.testTransferScenarios(jav...)</span>
+                <span class="method-start">168499 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">169466 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testInsufficientBalance</span>
+                <span class="method-start">175390 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testInsufficientBalance status=FAILURE method=ParaBankTests.testInsufficientBalance...)</span>
+                <span class="method-start">177848 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">178971 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testEmptyTransferFields</span>
+                <span class="method-start">184438 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testEmptyTransferFields status=SUCCESS method=ParaBankTests.testEmptyTransferFields...)</span>
+                <span class="method-start">187018 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">188411 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testSameAccountTransfer</span>
+                <span class="method-start">194115 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testSameAccountTransfer status=SUCCESS method=ParaBankTests.testSameAccountTransfer...)</span>
+                <span class="method-start">195960 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">198477 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">validateTransferConfirmation</span>
+                <span class="method-start">202628 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=validateTransferConfirmation status=SUCCESS method=ParaBankTests.validateTransferCo...)</span>
+                <span class="method-start">206135 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">225018 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testLoanScenarios(22. Loan Request Valid, 1000, 100)</span>
+                <span class="method-start">233114 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testLoanScenarios status=SUCCESS method=ParaBankTests.testLoanScenarios(java.lang.S...)</span>
+                <span class="method-start">236195 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">241225 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testLoanScenarios(24. Exceed Eligibility, 9999999, 1)</span>
+                <span class="method-start">246883 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testLoanScenarios status=SUCCESS method=ParaBankTests.testLoanScenarios(java.lang.S...)</span>
+                <span class="method-start">249602 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">251596 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testMissingLoanInfo</span>
+                <span class="method-start">256238 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testMissingLoanInfo status=FAILURE method=ParaBankTests.testMissingLoanInfo()[pri:2...)</span>
+                <span class="method-start">273722 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">276873 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyLoanStatusResult</span>
+                <span class="method-start">282330 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=verifyLoanStatusResult status=SUCCESS method=ParaBankTests.verifyLoanStatusResult()...)</span>
+                <span class="method-start">285453 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">291184 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">openSupportForm</span>
+                <span class="method-start">296539 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=openSupportForm status=SUCCESS method=ParaBankTests.openSupportForm()[pri:26, insta...)</span>
+                <span class="method-start">297187 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">298324 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testSupportForm(27. Submit Valid Support, Test User, test@test.com, 12345, Query, thank you)</span>
+                <span class="method-start">303691 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testSupportForm status=SUCCESS method=ParaBankTests.testSupportForm(java.lang.Strin...)</span>
+                <span class="method-start">309947 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">313799 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testSupportForm(29. Support Acknowledge, Agent X, agent@test.com, 9999, Automated msg, thank you)</span>
+                <span class="method-start">319022 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testSupportForm status=SUCCESS method=ParaBankTests.testSupportForm(java.lang.Strin...)</span>
+                <span class="method-start">324234 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">326897 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testEmptySupportFields</span>
+                <span class="method-start">334389 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testEmptySupportFields status=SUCCESS method=ParaBankTests.testEmptySupportFields()...)</span>
+                <span class="method-start">335804 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">336457 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testNavigationFlow</span>
+                <span class="method-start">340803 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testNavigationFlow status=SUCCESS method=ParaBankTests.testNavigationFlow()[pri:30,...)</span>
+                <span class="method-start">342484 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">343875 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testLogoRedirect</span>
+                <span class="method-start">350104 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testLogoRedirect status=SUCCESS method=ParaBankTests.testLogoRedirect()[pri:31, ins...)</span>
+                <span class="method-start">351100 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">351917 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testButtonsClickability</span>
+                <span class="method-start">356844 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testButtonsClickability status=SUCCESS method=ParaBankTests.testButtonsClickability...)</span>
+                <span class="method-start">356928 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">358196 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testUIAlignment</span>
+                <span class="method-start">362850 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testUIAlignment status=SUCCESS method=ParaBankTests.testUIAlignment()[pri:33, insta...)</span>
+                <span class="method-start">362906 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">363741 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testPopupsAndAlerts</span>
+                <span class="method-start">368850 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testPopupsAndAlerts status=SUCCESS method=ParaBankTests.testPopupsAndAlerts()[pri:3...)</span>
+                <span class="method-start">368914 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-suite after">
+                <span class="method-name">tearDownSuite</span>
+                <span class="method-start">369731 ms</span>
+              </div> <!-- configuration-suite after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>
